@@ -1,6 +1,7 @@
 package com.java17.testproject.model;
 
 import java.time.LocalDate;
+import java.util.Random;
 
 public class User {
     private String name;
